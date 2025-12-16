@@ -6,7 +6,6 @@
     "image": "https://res.cloudinary.com/dq5cwd3uz/image/upload/v1765910094/IMG_1151_o7izwb.jpg",
     "type": "sweet",
     "level": "medium",
-    "tags": ["sweet", "hot"],
     "ingredients": [
       "2 eggs",
       "1/4 cup milk",
@@ -28,7 +27,6 @@
     "image": "https://res.cloudinary.com/dq5cwd3uz/image/upload/v1765910095/IMG_1152_pqnowv.jpg",
     "type": "sweet",
     "level": "easy",
-    "tags": ["sweet", "warm"],
     "ingredients": [
       "1 cup flour",
       "1 tablespoon matcha powder",
@@ -49,7 +47,6 @@
     "image": "https://res.cloudinary.com/dq5cwd3uz/image/upload/v1765910095/IMG_1153_aqe2h7.jpg",
     "type": "sweet",
     "level": "medium",
-    "tags": ["sweet", "hot"],
     "ingredients": [
       "1 cup pancake mix",
       "3/4 cup milk",
@@ -70,7 +67,6 @@
     "image": "https://res.cloudinary.com/dq5cwd3uz/image/upload/v1765910095/IMG_1155_cesgi8.jpg",
     "type": "sweet",
     "level": "hard",
-    "tags": ["sweet", "warm"],
     "ingredients": [
       "3 cups bread flour",
       "1/2 cup milk",
@@ -92,7 +88,6 @@
     "image": "https://res.cloudinary.com/dq5cwd3uz/image/upload/v1765910096/IMG_1158_y11qe1.jpg",
     "type": "frozen",
     "level": "easy",
-    "tags": ["sweet", "frozen"],
     "ingredients": [
       "1 cup glutinous rice flour",
       "3/4 cup water",
@@ -113,7 +108,6 @@
     "image": "https://res.cloudinary.com/dq5cwd3uz/image/upload/v1765910095/IMG_1157_dinkzj.jpg",
     "type": "sweet",
     "level": "medium",
-    "tags": ["sweet", "hot"],
     "ingredients": [
       "2 cups all-purpose flour",
       "1 teaspoon yeast",
